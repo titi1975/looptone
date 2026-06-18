@@ -1,0 +1,75 @@
+# ==========================================
+# Variáveis de Ambiente e Segredos
+# ==========================================
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+*.pem
+*.key
+secrets.json
+
+# ==========================================
+# Ambientes Virtuais Python
+# ==========================================
+venv/
+venv1/
+env/
+.venv/
+env.bak/
+venv.bak/
+
+# ==========================================
+# Dependências Node.js
+# ==========================================
+node_modules/
+
+# ==========================================
+# Builds e Empacotamentos
+# ==========================================
+build/
+dist/
+*.egg-info/
+
+# ==========================================
+# Uploads de Áudio (gerados em runtime)
+# ==========================================
+uploads/
+
+# ==========================================
+# Python / Compilados / Cache
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ==========================================
+# Logs e Bancos de Dados Locais
+# ==========================================
+*.log
+logs/
+*.sqlite3
+*.db
+
+# ==========================================
+# IDEs e Editores de Código
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+settings.json
+
+# ==========================================
+# Testes e Cobertura de Código
+# ==========================================
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+.tox/
